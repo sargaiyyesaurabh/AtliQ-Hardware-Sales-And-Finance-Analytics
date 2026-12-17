@@ -24,11 +24,11 @@ The primary goal is to replace static spreadsheets with automated, dynamic repor
 ---
 
 ## 📂 Reports Generated
-1. **Customer Performance Report:** Tracks Net Sales across FY 2019, FY 2020, and FY 2021 alongside Year-over-Year (YoY) growth for key accounts (e.g., Amazon, Flipkart, Newegg).
-2. **Market Performance vs. Target Report:** Compares actual Net Sales against budgeted targets by country/market, highlighting percentage variances.
-3. **P&L Statement by Fiscal Year:** Summarizes Gross Sales, Pre-Invoice Deductions, Net Sales, COGS, Gross Margin, and GM% across fiscal years.
-4. **P&L Statement by Months & Quarters:** Tracks monthly and quarterly seasonality (incorporating AtliQ's Sep–Aug fiscal calendar).
-5. **P&L Statement by Markets:** Evaluates regional profitability and margin variations across global sub-zones.
+1. **`Customer Performance Report`:** Evaluates customer-wise Net Sales across FY 2019, FY 2020, and FY 2021 along with YoY growth (`21 vs 20 %`), highlighting top accounts like **Amazon ($82.1M)**, **AtliQ Exclusive ($61.1M)**, and **Atliq e Store ($53.0M)**, filterable by **Region, Market, and Division**.
+2. **`Market Performance vs Target`:** Compares actual Net Sales against budgeted sales targets across markets to track target achievement and variances.
+3. **`P & L Year` (P&L Statement by Fiscal Year):** Summarizes annual Net Sales, COGS, Gross Margin, and GM% across fiscal years.
+4. **`P & L Months` (P&L Statement by Fiscal Months & Quarters):** Tracks monthly and quarterly financial performance from September to August, stacked by Fiscal Year (FY 2019, FY 2020, etc.) with interactive filters for **Market, Region, Division, Customer, and FY**.
+
 
 ---
 

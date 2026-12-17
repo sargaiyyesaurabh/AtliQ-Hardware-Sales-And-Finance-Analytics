@@ -33,7 +33,7 @@ The primary goal is to replace static spreadsheets with automated, dynamic repor
 ---
 
 ## 📂 Reports Generated
-1. **Customer Performance Report:** Evaluates customer-wise Net Sales across FY 2019, FY 2020, and FY 2021 along with YoY growth (`21 vs 20 %`), highlighting top accounts like **Amazon ($82.1M)**, **AtliQ Exclusive ($61.1M)**, and **Atliq e Store ($53.0M)**, filterable by **Region, Market, and Division**.
+### 1. **Customer Performance Report:** Evaluates customer-wise Net Sales across FY 2019, FY 2020, and FY 2021 along with YoY growth (`21 vs 20 %`), highlighting top accounts like **Amazon ($82.1M)**, **AtliQ Exclusive ($61.1M)**, and **Atliq e Store ($53.0M)**, filterable by **Region, Market, and Division**.
 <img width="710" height="893" alt="Customer Performance_1" src="https://github.com/user-attachments/assets/c3a9394e-bbf3-413d-b3ea-fc9e2f3fd7a0" />
 <img width="782" height="707" alt="Customer Performance_2" src="https://github.com/user-attachments/assets/6e2a1429-a417-4e97-957c-3d0b64fc6807" />
 

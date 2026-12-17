@@ -1,4 +1,4 @@
-# AtliQ Hardware — Sales & Finance Analytics 
+# AtliQ Hardware - Sales & Finance Analytics 
 
 ## 📌 Project Overview
 **AtliQ Hardware** is a global consumer electronics company manufacturing and selling PCs, laptops, mice, printers, and peripherals across multiple international markets. This end-to-end Business Intelligence project leverages **Microsoft Excel (Power Query, Power Pivot, DAX, and Pivot Tables)** to analyze over 1.5 million sales and finance records from FY 2019 to FY 2021.

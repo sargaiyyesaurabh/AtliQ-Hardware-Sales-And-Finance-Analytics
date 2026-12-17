@@ -28,11 +28,14 @@ The primary goal is to replace static spreadsheets with automated, dynamic repor
  <img width="710" height="893" alt="Customer Performance_1" src="https://github.com/user-attachments/assets/c3a9394e-bbf3-413d-b3ea-fc9e2f3fd7a0" />
 <img width="782" height="707" alt="Customer Performance_2" src="https://github.com/user-attachments/assets/6e2a1429-a417-4e97-957c-3d0b64fc6807" />
 
+
 2. **Market Performance vs Target:** Compares actual Net Sales against budgeted sales targets across markets to track target achievement and variances.
  <img width="875" height="772" alt="Market Performance" src="https://github.com/user-attachments/assets/0089eda5-1715-4cc5-a3c3-d8850e1c678a" />
 
+
 3. **P & L Year (P&L Statement by Fiscal Year):** Summarizes annual Net Sales, COGS, Gross Margin, and GM% across fiscal years.
 <img width="1015" height="532" alt="P L By Fiscal Year" src="https://github.com/user-attachments/assets/9426f323-e552-4cf1-b3bd-f5979bfd3077" />
+
 
 4. **P & L Months (P&L Statement by Fiscal Months & Quarters):** Tracks monthly and quarterly financial performance from September to August, stacked by Fiscal Year (FY 2019, FY 2020, etc.) with interactive filters for **Market, Region, Division, Customer, and FY**.
 <img width="1157" height="1035" alt="P L Months" src="https://github.com/user-attachments/assets/41a268ce-935a-4742-a765-5870aac75a07" />

@@ -23,6 +23,15 @@ The primary goal is to replace static spreadsheets with automated, dynamic repor
 
 ---
 
+## 💡 Key Business Insights
+* **Explosive Top-Line Growth:** Total Net Sales surged by **204.5%** from **$196.7M in FY 2020** to **$598.9M in FY 2021**, driven heavily by the Peripherals & Accessories (P&A) division ($338.4M) and rapid growth in the PC division.
+* **Top Regional Market:** **India** emerged as the largest revenue-generating market at **$161.3M** in FY 2021, though it recorded a lower Gross Margin % due to high-volume, competitive pricing.
+* **Target Shortfalls:** Overall FY 2021 sales missed the global target by **9.2% (~$54.9M)**, with the USA experiencing the largest absolute shortfall, while markets like France, the UK, South Korea, and Italy exceeded their targets.
+* **Seasonality Trends:** Sales consistently peaked between **October and December** (Q1/Q2 of AtliQ's fiscal year), aligning with major festive and holiday shopping seasons.
+
+
+---
+
 ## 📂 Reports Generated
 1. **Customer Performance Report:** Evaluates customer-wise Net Sales across FY 2019, FY 2020, and FY 2021 along with YoY growth (`21 vs 20 %`), highlighting top accounts like **Amazon ($82.1M)**, **AtliQ Exclusive ($61.1M)**, and **Atliq e Store ($53.0M)**, filterable by **Region, Market, and Division**.
 <img width="710" height="893" alt="Customer Performance_1" src="https://github.com/user-attachments/assets/c3a9394e-bbf3-413d-b3ea-fc9e2f3fd7a0" />
@@ -39,15 +48,6 @@ The primary goal is to replace static spreadsheets with automated, dynamic repor
 
 4. **P & L Months (P&L Statement by Fiscal Months & Quarters):** Tracks monthly and quarterly financial performance from September to August, stacked by Fiscal Year (FY 2019, FY 2020, etc.) with interactive filters for **Market, Region, Division, Customer, and FY**.
 <img width="1157" height="1035" alt="P L Months" src="https://github.com/user-attachments/assets/41a268ce-935a-4742-a765-5870aac75a07" />
-
-
----
-
-## 💡 Key Business Insights
-* **Explosive Top-Line Growth:** Total Net Sales surged by **204.5%** from **$196.7M in FY 2020** to **$598.9M in FY 2021**, driven heavily by the Peripherals & Accessories (P&A) division ($338.4M) and rapid growth in the PC division.
-* **Top Regional Market:** **India** emerged as the largest revenue-generating market at **$161.3M** in FY 2021, though it recorded a lower Gross Margin % due to high-volume, competitive pricing.
-* **Target Shortfalls:** Overall FY 2021 sales missed the global target by **9.2% (~$54.9M)**, with the USA experiencing the largest absolute shortfall, while markets like France, the UK, South Korea, and Italy exceeded their targets.
-* **Seasonality Trends:** Sales consistently peaked between **October and December** (Q1/Q2 of AtliQ's fiscal year), aligning with major festive and holiday shopping seasons.
 
 ---
 

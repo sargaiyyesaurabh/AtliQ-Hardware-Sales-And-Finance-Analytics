@@ -33,7 +33,7 @@ The primary goal is to replace static spreadsheets with automated, dynamic repor
 ---
 
 ## 💡 Key Business Insights
-* **Explosive Top-Line Growth:** Total Net Sales surged by **304.5%** from **$196.7M in FY 2020** to **$598.9M in FY 2021**, driven heavily by the Peripherals & Accessories (P&A) division ($338.4M) and rapid growth in the PC division.
+* **Explosive Top-Line Growth:** Total Net Sales surged by **204.5%** from **$196.7M in FY 2020** to **$598.9M in FY 2021**, driven heavily by the Peripherals & Accessories (P&A) division ($338.4M) and rapid growth in the PC division.
 * **Top Regional Market:** **India** emerged as the largest revenue-generating market at **$161.3M** in FY 2021, though it recorded a lower Gross Margin % due to high-volume, competitive pricing.
 * **Target Shortfalls:** Overall FY 2021 sales missed the global target by **9.2% (~$54.9M)**, with the USA experiencing the largest absolute shortfall, while markets like France, the UK, South Korea, and Italy exceeded their targets.
 * **Seasonality Trends:** Sales consistently peaked between **October and December** (Q1/Q2 of AtliQ's fiscal year), aligning with major festive and holiday shopping seasons.
